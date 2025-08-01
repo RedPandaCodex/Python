@@ -1,15 +1,23 @@
-#Leia 2 valores inteiros e armazene-os nas variáveis A e B. Efetue a soma de A e B atribuindo o seu resultado na variável X. Imprima X conforme exemplo apresentado abaixo. Não apresente mensagem alguma além daquilo que está sendo especificado e não esqueça de imprimir o fim de linha após o resultado, caso contrário, você receberá "Presentation Error".
+#Números Positivos
+#Faça um programa que leia 6 valores. Estes valores serão somente negativos ou positivos (desconsidere os valores nulos). A seguir, mostre a quantidade de valores positivos digitados.
 
 #Entrada
-#A entrada contém 2 valores inteiros.
+#Seis valores, negativos e/ou positivos.
 
 #Saída
-#Imprima a mensagem "X = " (letra X maiúscula) seguido pelo valor da variável X e pelo final de linha. Cuide para que tenha um espaço antes e depois do sinal de igualdade, conforme o exemplo abaixo.
+#Imprima uma mensagem dizendo quantos valores positivos foram lidos.
 
+#---------------------------------------
 
-A = int(input())
-B = int(input())
+#Inicializa a contagem de positivos
+positivos = 0
 
-X = A + B
+#Lê 6 valores
+for _ in range(6):
+    valor = float(input())
+    #Verifica se o valor é positivo
+    if valor > 0:
+        positivos += 1
 
-print(f"X = {X}")
+#Exibe a quantidade de valores positivos
+print(f"{positivos} valores positivos")
